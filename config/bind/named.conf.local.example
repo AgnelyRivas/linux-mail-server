@@ -1,0 +1,5 @@
+// Fragmento de zona directa; integrar solo si no existe ya.
+zone "ejemplo.prueba" {
+    type master;
+    file "/etc/bind/db.ejemplo.prueba";
+};

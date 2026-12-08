@@ -1,0 +1,6 @@
+# Dovecot 2.4.x: fragmento reconstruido de la configuración corregida.
+# Las rutas son locales al laboratorio; no se incluyen certificados ni claves.
+ssl = yes
+ssl_server_cert_file = /etc/ssl/private/ejemplo.prueba
+ssl_server_key_file = /etc/ssl/private/ejemplo.prueba
+ssl_min_protocol = TLSv1.2

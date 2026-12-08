@@ -1,0 +1,5 @@
+# Dovecot 2.4.x: sustituir los ajustes activos de mbox
+# y retirar mail_inbox_path de mbox.
+mail_driver = maildir
+mail_home = /home/%{user | username}
+mail_path = ~/Maildir

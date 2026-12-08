@@ -1,0 +1,4 @@
+# Fragmento del servicio Submission. No reemplazar master.cf completo.
+# No habilita por sí solo SMTP AUTH (SASL).
+submission inet n - y - - smtpd
+  -o smtpd_tls_security_level=encrypt

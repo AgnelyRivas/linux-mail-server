@@ -1,0 +1,15 @@
+; Ejemplo de zona directa del laboratorio. No sustituir una zona existente sin revisarla.
+$TTL 604800
+@ IN SOA ns1.ejemplo.prueba. admin.ejemplo.prueba. (
+    3
+    604800
+    86400
+    2419200
+    604800 )
+@         IN NS    ns1.ejemplo.prueba.
+@         IN A     172.16.0.1
+ns1       IN A     172.16.0.1
+pc1       IN A     172.16.0.66
+mail      IN A     172.16.0.1
+recepcion IN CNAME pc1.ejemplo.prueba.
+@         IN MX    10 mail.ejemplo.prueba.
